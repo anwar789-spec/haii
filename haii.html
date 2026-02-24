@@ -1,0 +1,33 @@
+import time
+
+def ketik(teks, delay=0.05):
+    for huruf in teks:
+        print(huruf, end="", flush=True)
+        time.sleep(delay)
+    print()
+
+nama = input("Siapa nama kamu? ")
+
+print("\n")
+ketik(f"Hai {nama}... 😊")
+time.sleep(1)
+
+ketik("Aku cuma mau bilang sesuatu sebentar aja...")
+time.sleep(1)
+
+ketik("Sejak aku kenal kamu, hari-hariku jadi lebih berwarna ✨")
+time.sleep(1)
+
+ketik("Kamu itu manis, baik, dan selalu bikin senyum 😄")
+time.sleep(1)
+
+jawab = input("\nKalau aku traktir kamu es krim, kamu mau jalan bareng aku nggak? (iya/tidak) ")
+
+if jawab.lower() == "iya":
+    ketik("\nYeay! 😍")
+    ketik("Siap-siap ya, aku jemput jam 5! 😉")
+else:
+    ketik("\nNggak apa-apa kok 😊")
+    ketik("Yang penting kamu tetap tersenyum hari ini!")
+
+ketik("\nTerima kasih udah baca sampai akhir 💖")
